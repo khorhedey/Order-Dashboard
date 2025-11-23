@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="logo"></div>
+      <ul class="main">
+        <div class="active">
+          <a href="#">
+            <i class="bxr bx-dashboard-alt"></i> <span>Dashboard</span>
+          </a>
+        </div>
+        <div>
+          <a href="#">
+            <i class='bxr  bx-dock-top-left-alt'  ></i> 
+            <span>Products</span>
+          </a>
+        </div>
+        <div>
+          <a href="#">
+            <i class="bxr bx-chart-bar-rows"></i>
+            <span>Inventory</span>
+          </a>
+        </div>
+        <div>
+          <a href="#">
+            <i class='bxr  bx-cart-plus'  ></i> 
+            <span>Purchase Orders</span>
+          </a>
+        </div>
+        <div>
+          <a href="#">
+            <i class='bxr  bx-cart'  ></i> 
+            <span>Sales Orders</span>
+          </a>
+        </div>
+        <div>
+          <a href="#">
+            <i class='bxr  bx-chart-trend'  ></i> 
+            <span>Reports</span>
+          </a>
+        </div>
+        <div>
+          <a href="#">
+            <i class="bxr bxs-cog bx-flip-horizontal"></i>
+            <span>Settings</span>
+          </a>
+        </div>
+        <li class="logout">
+          <a href="#">
+            <i class="bxr bxs-arrow-to-right-stroke"></i>
+            <span>Logout</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="main-content">
+      <div class="header-wrapper">
+        <div class="header-title">
+          <h2>Dashboard</h2>
+        </div>
+        <div class="user-info">
+          <div class="search-box">
+            <i class="bxr bx-search"></i>
+            <input type="text" placeholder="Search" />
+          </div>
+          <img src="./images/img.jpg" alt="" />
+        </div>
+      </div>
+
+      <div class="card-container">
+        <h3 class="main-title">Today's data</h3>
+        <div class="card-wrapper">
+          <div class="payment-card">
+            <div class="card-header">
+              <div class="amount">
+                <span class="title"> PRODUCTS </span>
+              </div>
+              <i class='bxr  bx-clipboard-minus'  ></i>  
+            </div>
+            <span class="card-details"> 3448</span>
+          </div>
+          <div class="payment-card">
+            <div class="card-header">
+              <div class="amount">
+                <span class="title"> PURCHASE ORDERS </span>
+              </div>
+              <i class='bxr  bx-list-square dark-purple'  ></i> 
+            </div>
+            <span class="card-details">448</span>
+          </div>
+          <div class="payment-card">
+            <div class="card-header">
+              <div class="amount">
+                <span class="title"> SALES ORDERS </span>
+              </div>
+              <i class='bxr  bx-price-tag dark-blue'  ></i> 
+            </div>
+            <span class="card-details">48</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabular-wrapper">
+        <h3 class="main-title">Order Records</h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Transaction Type</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th>Category</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+              <tbody>
+                <tr>
+                    <td>
+                        2023-05-01
+                    </td>
+                    <td>Expenses</td>
+                    <td>Office Supply</td>
+                    <td>$250</td>
+                    <td>Office Expenses</td>
+                    <td>Pending</td>
+                    <td><button>Edit</button></td>
+                </tr>
+                <tr>
+                    <td>
+                        2023-05-01
+                    </td>
+                    <td>Expenses</td>
+                    <td>Utensils</td>
+                    <td>$30</td>
+                    <td>kitchen</td>
+                    <td>Shipped</td>
+                    <td><button>Edit</button></td>
+                </tr>
+                <tr>
+                    <td>
+                        2023-05-01
+                    </td>
+                    <td>Expenses</td>
+                    <td>Weapons</td>
+                    <td>$4000</td>
+                    <td>Military</td>
+                    <td>cancelled</td>
+                    <td><button>Edit</button></td>
+                </tr>
+              </tbody>
+            </thead>
+          </table>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
